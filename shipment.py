@@ -113,6 +113,8 @@ class NacexMixin(ModelSQL, ModelView):
                 return
             suffix = None
 
+        # TODO: Use Transaction().atexit() to delete the temporary label.
+        # The carrier wizard reads the file after this method returns.
         with tempfile.NamedTemporaryFile(
                 prefix='%s-nacex-%s-%s-' % (dbname, agencia, numero),
                 suffix=suffix, delete=False) as temp:

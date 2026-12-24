@@ -190,8 +190,7 @@ class ShipmentOut(NacexMixin, metaclass=PoolMeta):
     def check_duplicate_package(self):
         if self.carrier_service and self.carrier_service.api.method == 'nacex':
             return
-        else:
-            super().check_duplicate_package
+        super().check_duplicate_package()
 
     @classmethod
     def send_nacex(cls, api, shipments):

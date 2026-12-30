@@ -28,7 +28,7 @@ msgstr "hora_fin1"
 
 msgctxt "field:carrier.api,nacex_hora_fin2:"
 msgid "hora_fin2"
-msgstr ""
+msgstr "hora_fin2"
 
 msgctxt "field:carrier.api,nacex_hora_ini1:"
 msgid "hora_ini1"
@@ -176,19 +176,19 @@ msgstr "Sense ealerta"
 
 msgctxt "selection:carrier.api,print_report:"
 msgid "Nacex IMAGEN"
-msgstr ""
+msgstr "Nacex IMAGEN"
 
 msgctxt "selection:carrier.api,print_report:"
 msgid "Nacex TECFV4"
-msgstr ""
+msgstr "Nacex TECFV4"
 
 msgctxt "selection:carrier.api,print_report:"
 msgid "Nacex TECSV4"
-msgstr ""
+msgstr "Nacex TECSV4"
 
 msgctxt "selection:carrier.api,print_report:"
 msgid "Nacex ZEBRA"
-msgstr ""
+msgstr "Nacex ZEBRA"
 
 msgctxt "selection:stock.shipment.out,nacex_frec_codigo:"
 msgid "Interdia aerial"
@@ -208,11 +208,11 @@ msgstr "Puente urbano nit"
 
 msgctxt "selection:stock.shipment.out,nacex_ret:"
 msgid "N"
-msgstr ""
+msgstr "N"
 
 msgctxt "selection:stock.shipment.out,nacex_ret:"
 msgid "S"
-msgstr ""
+msgstr "S"
 
 msgctxt "selection:stock.shipment.out,nacex_tip_ea:"
 msgid "Ealerta informed by EMAIL"
@@ -244,11 +244,11 @@ msgstr "Puente urbano nit"
 
 msgctxt "selection:stock.shipment.out.return,nacex_ret:"
 msgid "N"
-msgstr ""
+msgstr "N"
 
 msgctxt "selection:stock.shipment.out.return,nacex_ret:"
 msgid "S"
-msgstr ""
+msgstr "S"
 
 msgctxt "view:carrier.api:"
 msgid "Nacex"
